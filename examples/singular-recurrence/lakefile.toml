@@ -1,0 +1,5 @@
+name = "singular_recurrence"
+defaultTargets = ["TwoStep"]
+
+[[lean_lib]]
+name = "TwoStep"
